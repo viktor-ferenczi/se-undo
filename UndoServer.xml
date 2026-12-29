@@ -10,7 +10,7 @@
     <Description>
         Undo and redo for the players of a dedicated server, as in single player.
 
-        Players need the Undo client plugin from PluginHub. The server records what
+        Players need the Undo client plugin from Pulsar Hub. The server records what
         they build, remove, paste, delete, paint and change in the terminal, keeps
         each player's history in the world save and replays Ctrl-Z / Ctrl-Y here,
         where removed blocks and deleted grids come back under their old ids with

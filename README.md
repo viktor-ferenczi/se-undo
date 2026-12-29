@@ -55,7 +55,7 @@ Where it works, always in creative or in survival with creative tools enabled:
 - Friends multiplayer as the host. Joined players who run Undo get it too.
 - Joining a friend's game, if the host runs Undo.
 - On a dedicated server that runs the Undo companion, the Magnetar plugin of the same
-  name from MagnetarHub. The server keeps each player's history in the world save and
+  name from Magnetar Hub. The server keeps each player's history in the world save and
   replays the steps, so removed blocks and deleted grids come back as themselves.
   The client only asks for a step; the server checks every one of them.
 
@@ -76,7 +76,7 @@ allowed in survival, and how the server companion works.
 
 Based on the [server plugin template](https://github.com/CometWorks/server-plugin-template):
 `ClientPlugin` (Pulsar), `ServerPlugin` (Magnetar) and `Shared`, which both compile. The
-manifests are `Undo.xml` for PluginHub and `UndoServer.xml` for MagnetarHub, with the same id.
+manifests are `Undo.xml` for Pulsar Hub and `UndoServer.xml` for Magnetar Hub, with the same id.
 Run `setup.py` once to detect the game and dedicated server folders, then build the solution.
 Load the working copy through a Pulsar or Magnetar development folder. Builds deploy only if
 `Pulsar` or `MagnetarData` is set in `Directory.Build.props.user`, see the template's README
