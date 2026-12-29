@@ -29,10 +29,15 @@ A Pulsar folder of its own, with only the Remote and Undo dev folders enabled:
 cp -p ~/.se-test/undo/Interim.bin ~/.se-test/undo/UndoInterim.bin
 ```
 
-Then register this repo in `~/.se-test/undo/Legacy/Sources/sources.xml` as a
-`LocalPlugin` (file `Undo.xml`) next to `remote`, and leave only these two in the
-`DevFolder` list of `~/.se-test/undo/Legacy/Profiles/Current.xml`: `remote` and
-`AC284074-A676-4930-B47A-F30450988608`.
+In the instance's `Legacy` folder, register this repo as a `LocalPlugin`
+(file `Undo.xml`) next to `remote`. Pulsar 2.5 uses `sources.xml` and earlier
+versions use `Sources/sources.xml`. The rig edits the nested path, so check that
+it links to the active file when using a migrated instance.
+
+Enable only `remote` and `AC284074-A676-4930-B47A-F30450988608` in
+`Profiles/Current.xml`. Pulsar 2.5 saves one `<Plugin Id="remote" />` per entry under
+`Plugins`. The rig writes the older `DevFolder` list, which Pulsar still reads
+when the new list is absent.
 
 The renamed launcher keeps the client out of reach of anything that stops
 `Interim.bin` by name.
