@@ -51,7 +51,10 @@ One time setup, a second Pulsar folder for the client that joins the server:
 cp -p ~/.se-test/undo-mp/Interim.bin ~/.se-test/undo-mp/UndoMpInterim.bin
 ```
 
-Its `Legacy/Sources/sources.xml` has to list `direct-transport` as a local plugin, which
+The rig edits `Legacy/Sources/sources.xml`. With a migrated Pulsar 2.5 template,
+check that this path links to the instance's private `Legacy/sources.xml`.
+If the two files are separate, the rig edits the wrong one. The active file must list
+`direct-transport` as a local plugin, which
 it does when the folder is cloned from a Pulsar folder that has it. The rig writes the
 profile on every start and points the `remote` and `se-undo` sources at the working
 copies next to each other (`se1/plugins/remote` and this repo). The second client's
