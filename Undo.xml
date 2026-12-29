@@ -27,7 +27,7 @@
         - Offline games
         - Friends multiplayer as the host. Joined players who run Undo get it too.
         - Joining a friend's game, if the host runs Undo
-        - On a dedicated server running the Undo companion, a Magnetar plugin from MagnetarHub. The server keeps the history and checks every step.
+        - On a dedicated server running the Undo companion, a Magnetar plugin from Magnetar Hub. The server keeps the history and checks every step.
 
         Where it is off, it records nothing and all keys stay as in the game.
 
